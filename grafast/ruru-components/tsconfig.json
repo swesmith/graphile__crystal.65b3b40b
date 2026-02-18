@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "declarationDir": "./dist",
+    "outDir": "./dist",
+    "jsx": "react-jsx",
+    "target": "es2022",
+    "lib": ["dom", "es2022"],
+
+    "noUncheckedIndexedAccess": false,
+    "moduleResolution": "NodeNext",
+    "module": "NodeNext"
+  },
+  "include": ["src"],
+  "references": [{ "path": "../grafast" }, { "path": "../ruru-types" }]
+}

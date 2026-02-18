@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "declarationDir": "./dist",
+    "outDir": "./dist"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../codegen-plugin" },
+    { "path": "../../utils/lru" },
+    { "path": "../../utils/pg-sql2" },
+    { "path": "../../utils/graphile-config" }
+  ]
+}

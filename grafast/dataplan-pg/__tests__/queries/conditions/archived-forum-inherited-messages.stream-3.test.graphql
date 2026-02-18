@@ -1,0 +1,18 @@
+## expect(errors).toBeFalsy()
+## expect(queries).toHaveLength(9);
+# PERF: should be able to change queries down to 7 by inlining author, but only
+# because `pageInfo` was not requested.
+{
+  forums(includeArchived: EXCLUSIVELY) {
+    name
+    messagesConnection(includeArchived: INHERIT) {
+      nodes @stream(initialCount: 1) {
+        body
+        author {
+          username
+          gravatarUrl
+        }
+      }
+    }
+  }
+}

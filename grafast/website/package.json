@@ -1,0 +1,69 @@
+{
+  "name": "@localrepo/grafast-website",
+  "version": "0.0.1-rc.0",
+  "private": true,
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "swizzle": "docusaurus swizzle",
+    "deploy": "docusaurus deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids",
+    "posttest": "yarn build",
+    "mermaid:update": "cd examples/users-and-friends && node index.mjs docs",
+    "test": "cd examples/users-and-friends && node index.mjs"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "^6.20.0",
+    "@codemirror/commands": "^6.10.0",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/language": "^6.11.3",
+    "@codemirror/lint": "^6.9.2",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.8",
+    "@docusaurus/core": "^3.9.2",
+    "@docusaurus/preset-classic": "^3.9.2",
+    "@docusaurus/remark-plugin-npm2yarn": "^3.9.2",
+    "@docusaurus/theme-common": "^3.9.2",
+    "@mdx-js/react": "^3.1.1",
+    "@uiw/codemirror-theme-github": "^4.25.3",
+    "@uiw/react-codemirror": "^4.25.3",
+    "clsx": "^2.1.1",
+    "cm6-graphql": "^0.2.1",
+    "codemirror": "^6.0.2",
+    "grafast": "workspace:^",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-error-boundary": "^6.0.0",
+    "ruru-components": "workspace:^"
+  },
+  "devDependencies": {
+    "@docusaurus/module-type-aliases": "^3.9.2",
+    "@docusaurus/plugin-content-docs": "^3.9.2",
+    "@lezer/highlight": "^1.2.3",
+    "@types/react": "^19.2.7",
+    "dataloader": "^2.2.3",
+    "graphql": "^16.9.0",
+    "mermaid": "^11.12.1",
+    "sqlite3": "^5.1.7"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

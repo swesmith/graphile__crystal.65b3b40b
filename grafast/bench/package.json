@@ -1,0 +1,50 @@
+{
+  "name": "@localrepo/grafast-bench",
+  "version": "0.0.1-rc.0",
+  "private": true,
+  "description": "Grafast benchmarks",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "bin": "dist/cli-run.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "true"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graphile/crystal.git"
+  },
+  "author": "Benjie Gillam <code@benjiegillam.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/graphile/crystal/issues"
+  },
+  "homepage": "https://github.com/graphile/crystal/tree/main/grafast/bench",
+  "dependencies": {
+    "grafast": "workspace:^",
+    "graphile-config": "workspace:^",
+    "graphql": "^16.9.0",
+    "tslib": "^2.8.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/glob": "^9.0.0",
+    "@types/node": "^22.19.1",
+    "glob": "^13.0.0",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist",
+    "index.js"
+  ]
+}
